@@ -1,0 +1,9 @@
+/*.jpg
+/train/
+/test/
+/outputs/dataset_lora_pret.zip
+/outputs/lora_essais_2_et_3.zip
+/inventaire_portes_bleues.xlsx
+__pycache__/
+.venv/
+.env
