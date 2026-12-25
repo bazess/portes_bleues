@@ -1,0 +1,9 @@
+.cache/
+outputs/
+data/train/
+data/test/
+data/*.zip
+*.safetensors
+__pycache__/
+.ipynb_checkpoints/
+.venv/

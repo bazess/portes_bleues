@@ -1,0 +1,11 @@
+{
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "runs": {"r4_500": [4, 500], "r8_500": [8, 500], "r4_1000": [4, 1000]},
+  "seed": 42,
+  "generation": {"width": 512, "height": 512, "num_inference_steps": 25, "guidance_scale": 7.5},
+  "prompts": [
+    "A photo of a traditional blue wooden door with metal studs in Chefchaouen, Morocco",
+    "A photo of a turquoise double door under a stone arch in a Moroccan medina",
+    "A photo of a dark blue wooden door with a brass knocker in a whitewashed wall in Asilah"
+  ]
+}
